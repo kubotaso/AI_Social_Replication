@@ -14,8 +14,8 @@ The following files are not included in this repository due to copyright restric
 
 **`Bryson_paper.pdf`**
 
-- **JSTOR**: <https://www.jstor.org/stable/2096460>
-- **DOI**: `10.2307/2096460`
+- **JSTOR**: <https://www.jstor.org/stable/2096459>
+- **DOI**: `10.2307/2096459`
 
 Save the PDF as `Bryson_paper.pdf` in this directory.
 
